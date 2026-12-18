@@ -14,7 +14,7 @@ date: '2025-12-15'
 
 **熵是信息量的一种度量**。但“信息量”又是什么？
 
-在信息论中，香农（Shannon）提出： 
+在信息论中，香农（Shannon）提出：
 
 > 一个事件 <span class="math"><math><mi>x</mi></math></span> 发生时所携带的信息量（也称为“自信息”，self-information）定义为：
 
